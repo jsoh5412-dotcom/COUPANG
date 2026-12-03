@@ -1,16 +1,17 @@
-# 컷 리스트: 발각질제거기-3 v3 (2026-11-03)
+# 컷 리스트: 발각질제거기-3 v4 (2026-12-03, 8자형 단일)
 
-| 섹션 | 제목 | 사진 |
-|---|---|---|
-| hero | 타원, 망고, 8자. | inputs/ai/v3/hero.png |
-| empathy | 찜질방 가방에 / 그냥 넣기 찝찝해요 | inputs/ai/v3/e_bag.png, inputs/ai/v3/e_towel.png, inputs/ai/v3/e_sock.png, inputs/ai/v3/e_gift.png |
-| feature | 유리 면은 같고, / 쥐는 모양만 달라요 | inputs/nukki/trio.png |
-| feature | 망고는 / 손바닥에 감겨요 | inputs/ai/v3/mango.png |
-| feature | 찜질방 가방에 / 그대로 넣어요 | inputs/ai/v3/case.png |
-| feature | 확대해 보면 / 돌기가 촘촘해요 | inputs/nukki/b.png |
-| feature | 8자는 / 가운데를 잡아요 | inputs/ai/v3/eight.png |
-| feature | 단순한 걸 좋아하면 / 타원을 보세요 | inputs/ai/v3/oval.png |
-| feature | 찜질방 가방에도 / 케이스째 넣어요 | inputs/ai/v3/pouch.png |
-| feature | 풋파일에 / 케이스가 왜 없었을까요 | inputs/ai/v3/casef.png |
-| feature | 셋 중 하나는 / 내 손에 맞아요 | inputs/ai/v3/trio2.png |
-| finale | 엄마 건 망고로, | inputs/ai/v3/finale.png |
+입력은 모두 새 공급처 68006371 실제 사진(`inputs/source/68006371/`, 도매꾹 이미지 사용 허용)이다. 이전 공급처(64195047) 사진과 그 사진으로 만든 v3 제품 컷은 쓰지 않는다.
+**아직 만들지 않았다.** 맥북 상페 세션에서 만든다. 공급처 사진에 없는 것(접사 등)은 섹션을 빼고 `촬영필요.md`에 남긴다.
+
+| 섹션 | 제목 | 파일 | 종류 | 만드는 법 |
+|---|---|---|---|---|
+| hero | 잘록한 8자, / 가운데를 쥐어요 | inputs/ai/v4/hero.png | AI 제품 컷 (결정 44) | 실제 8자 사진 기준, 밝은 욕실 선반 위. 썸네일은 실제 사진 |
+| empathy | 찜질방 가방에 / 그냥 넣기 찝찝해요 | inputs/ai/v3/e_*.png | 제품 없는 AI 장면 | v3 재사용 |
+| feature | 둥근 유리 두 쪽, / 가운데는 잘록하게 | inputs/nukki/v4/eight.png | 실제 사진 누끼 | 공급처 정면 사진 배경 지우기 |
+| feature | 잘록한 가운데에 / 손가락이 걸려요 | inputs/ai/v4/grip.png | AI 제품 컷 | 수건 위 제품만. 손 합성은 어색하면 빼기 |
+| feature | 확대해 보면 / 돌기가 보여요 | inputs/nukki/v4/macro.png | 실제 사진 | 공급처 접사 잘라 쓰기. 없으면 섹션 삭제 |
+| feature | 쓰고 나면 / 둥근 보관함으로 | inputs/ai/v4/box.png | AI 제품 컷 | 실제 흰 원통 보관함 사진 기준. 크기 비율 대조 |
+| feature | 찜질방 가방에도 / 보관함째 넣어요 | inputs/ai/v4/bag.png | AI 제품 컷 | 가방 속 보관함 |
+| feature | 투명해서 / 욕실 어디에 둬도 | inputs/ai/v4/sink.png | AI 제품 컷 | 세면대 옆 |
+| finale | 욕실 한쪽에, / 유리 8자 하나 | inputs/ai/v4/finale.png | AI 제품 컷 | 제품 + 보관함 |
+| 썸네일 | (글자 없음) | 썸네일_1000.jpg | 실제 사진 | 8자 누끼 + 보관함, 어두운 그림자로 유리 윤곽 보강 |

@@ -1,29 +1,15 @@
 {
- "title": "발각질제거기-3 v3",
+ "title": "발각질제거기-3 v4",
  "sections": [
   {
    "type": "hero",
-   "img": "inputs/ai/v3/hero.png",
-   "h1": "타원, 망고, 8자.",
-   "big": "내 손은<br>어느 쪽일까요",
-   "bigsize": 98,
-   "sub": "모양을 고르는 유리 각질 제거기, 투명 케이스 포함",
-   "seals": [
-    [
-     "모양",
-     "3가지",
-     54
-    ],
-    [
-     "케이스",
-     "포함",
-     60
-    ]
-   ],
-   "band": [
-    "타원 · 망고 · 8자",
-    "1개 + 투명 케이스"
-   ]
+   "img": "inputs/ai/v4/hero.png",
+   "h1": "잘록한 8자,",
+   "big": "가운데를<br>쥐어요",
+   "bigsize": 104,
+   "sub": "유리 각질 제거기 8자형, 보관함 함께",
+   "seals": [["모양", "8자형", 54], ["보관함", "포함", 54]],
+   "band": ["유리 8자형", "1개 + 보관함"]
   },
   {
    "type": "empathy",
@@ -31,144 +17,73 @@
    "h": "찜질방 가방에<br><span class=\"hl\">그냥 넣기 찝찝해요</span>",
    "size": 56,
    "cuts": [
-    {
-     "img": "inputs/ai/v3/e_bag.png",
-     "t": "찜질방",
-     "c": "가방에 그냥 넣기엔"
-    },
-    {
-     "img": "inputs/ai/v3/e_towel.png",
-     "t": "욕실",
-     "c": "쓰고 나서 둘 곳이 없어요"
-    },
-    {
-     "img": "inputs/ai/v3/e_sock.png",
-     "t": "스타킹",
-     "c": "뒤꿈치가 먼저 걸려요"
-    },
-    {
-     "img": "inputs/ai/v3/e_gift.png",
-     "t": "선물",
-     "c": "엄마 욕실에 하나 놓고 싶을 때"
-    }
+    {"img": "inputs/ai/v3/e_bag.png", "t": "찜질방", "c": "가방에 그냥 넣기엔"},
+    {"img": "inputs/ai/v3/e_towel.png", "t": "욕실", "c": "쓰고 나서 둘 곳이 없어요"},
+    {"img": "inputs/ai/v3/e_sock.png", "t": "스타킹", "c": "뒤꿈치가 먼저 걸려요"},
+    {"img": "inputs/ai/v3/e_gift.png", "t": "선물", "c": "엄마 욕실에 하나 놓고 싶을 때"}
    ]
   },
   {
    "type": "feature",
-   "h": "유리 면은 같고,<br><span class=\"hl\">쥐는 모양만 달라요</span>",
-   "size": 64,
-   "img": "inputs/nukki/trio.png",
+   "h": "둥근 유리 두 쪽,<br><span class=\"hl\">가운데는 잘록하게</span>",
+   "size": 62,
+   "img": "inputs/nukki/v4/eight.png",
    "style": "width:780px;display:block;background:#fff",
    "pale": true,
-   "p": "타원, 망고, 8자 중에서 하나를 골라요."
+   "p": "유리 두 쪽을 가운데 연결부로 이은 8자 모양이에요."
   },
   {
    "type": "overview",
-   "items": [
-    [
-     "5 × 10cm",
-     "타원"
-    ],
-    [
-     "5.5 × 9.5cm",
-     "망고"
-    ],
-    [
-     "5 × 12.5cm",
-     "8자"
-    ],
-    [
-     "케이스",
-     "모양별 포함"
-    ]
-   ]
+   "items": [["8자형", "모양"], ["유리", "다듬는 면"], ["보관함", "함께 구성"], ["없음", "충전·리필"]]
   },
   {
    "type": "feature",
-   "h": "망고는<br><span class=\"hl\">손바닥에 감겨요</span>",
+   "h": "잘록한 가운데에<br><span class=\"hl\">손가락이 걸려요</span>",
    "size": 64,
-   "img": "inputs/ai/v3/mango.png",
+   "img": "inputs/ai/v4/grip.png",
    "style": "height:1170px;object-fit:cover",
    "pale": false,
-   "p": "옵션에서 타원, 망고, 8자 중에 골라요.",
+   "p": "가운데를 쥐고 한 방향으로 살살 밀어요.",
    "point": "POINT 1"
   },
   {
    "type": "feature",
-   "h": "찜질방 가방에<br><span class=\"hl\">그대로 넣어요</span>",
+   "h": "확대해 보면<br><span class=\"hl\">돌기가 보여요</span>",
    "size": 64,
-   "img": "inputs/ai/v3/case.png",
-   "style": "height:auto",
+   "img": "inputs/nukki/v4/macro.png",
+   "style": "width:780px;display:block;background:#fff",
    "pale": true,
-   "p": "물기를 말린 뒤 투명 케이스에 넣어요.",
+   "p": "유리 면의 돌기 모양을 공급처 실제 사진으로 보여 드려요.",
    "point": "POINT 2"
   },
   {
    "type": "feature",
-   "h": "확대해 보면<br><span class=\"hl\">돌기가 촘촘해요</span>",
+   "h": "쓰고 나면<br><span class=\"hl\">둥근 보관함으로</span>",
    "size": 64,
-   "img": "inputs/nukki/b.png",
-   "style": "width:286px;display:block;margin:0 auto;background:#fff",
+   "img": "inputs/ai/v4/box.png",
+   "style": "height:auto",
    "pale": false,
-   "p": "유리 면의 돌기 모양을 공급처 사진으로 보여 드려요.",
+   "p": "물로 헹궈 물기를 말린 뒤 보관함에 넣어요.",
    "point": "POINT 3"
   },
   {
    "type": "feature",
-   "h": "8자는<br><span class=\"hl\">가운데를 잡아요</span>",
+   "h": "찜질방 가방에도<br><span class=\"hl\">보관함째 넣어요</span>",
    "size": 64,
-   "img": "inputs/ai/v3/eight.png",
-   "style": "height:1170px;object-fit:cover",
-   "pale": true,
-   "p": "8자형 연결부 재질은 공급처 표기가 없어요."
-  },
-  {
-   "type": "feature",
-   "h": "단순한 걸 좋아하면<br><span class=\"hl\">타원을 보세요</span>",
-   "size": 64,
-   "img": "inputs/ai/v3/oval.png",
+   "img": "inputs/ai/v4/bag.png",
    "style": "height:1170px;object-fit:cover",
    "pale": true
   },
   {
    "type": "compare",
-   "h": "충전형, 패드형,<br><span class=\"hl\">그리고 모양 고르는 유리</span>",
+   "h": "충전형, 패드형,<br><span class=\"hl\">그리고 유리 8자</span>",
    "size": 58,
-   "cols": [
-    "패드 교체형",
-    "전동형",
-    "금속 풋파일",
-    "이 제품"
-   ],
+   "cols": ["패드 교체형", "전동형", "금속 풋파일", "이 제품"],
    "rows": [
-    [
-     "교체<br>소모품",
-     "패드",
-     "롤러 등",
-     "제품별",
-     "없음"
-    ],
-    [
-     "충전·<br>배터리",
-     "없음",
-     "필요",
-     "없음",
-     "없음"
-    ],
-    [
-     "다듬는 면",
-     "패드",
-     "롤러",
-     "금속",
-     "유리"
-    ],
-    [
-     "모양",
-     "제품별",
-     "제품별",
-     "제품별",
-     "3가지 중 선택"
-    ]
+    ["교체<br>소모품", "패드", "롤러 등", "제품별", "없음"],
+    ["충전·<br>배터리", "없음", "필요", "없음", "없음"],
+    ["다듬는 면", "패드", "롤러", "금속", "유리"],
+    ["보관함", "제품별", "제품별", "제품별", "포함"]
    ]
   },
   {
@@ -176,143 +91,67 @@
    "h": "마른 발에, 한 방향,<br><span class=\"hl\">그리고 물</span>",
    "size": 58,
    "steps": [
-    {
-     "n": 1,
-     "c": "마른 발에 써요"
-    },
-    {
-     "n": 2,
-     "c": "한 방향으로 살살 밀어요"
-    },
-    {
-     "n": 3,
-     "c": "물로 헹궈 말린 뒤 케이스에 넣어요"
-    }
+    {"n": 1, "c": "마른 발에 써요"},
+    {"n": 2, "c": "가운데를 쥐고 한 방향으로 살살"},
+    {"n": 3, "c": "물로 헹궈 말린 뒤 보관함에"}
    ]
   },
   {
    "type": "feature",
-   "h": "찜질방 가방에도<br><span class=\"hl\">케이스째 넣어요</span>",
+   "h": "투명해서<br><span class=\"hl\">욕실 어디에 둬도</span>",
    "size": 64,
-   "img": "inputs/ai/v3/pouch.png",
-   "style": "height:auto",
-   "pale": false,
-   "p": "케이스째 가방에 넣어요."
-  },
-  {
-   "type": "feature",
-   "h": "풋파일에<br><span class=\"hl\">케이스가 왜 없었을까요</span>",
-   "size": 64,
-   "img": "inputs/ai/v3/casef.png",
+   "img": "inputs/ai/v4/sink.png",
    "style": "height:1170px;object-fit:cover",
    "pale": false
   },
   {
    "type": "checklist",
-   "h": "손에 안 맞는 풋파일을<br>써 본 분께",
+   "h": "이런 분께<br>유리 8자를 권해요",
    "items": [
-    "둘 곳이 없어 안 쓰던 분",
+    "풋파일 둘 곳이 마땅치 않던 분",
     "찜질방, 여행이 잦은 분",
-    "엄마 선물을 고민하는 분",
     "리필 패드가 귀찮은 분",
-    "손이 작거나 긴 분"
+    "충전하는 기계가 번거로운 분",
+    "엄마 선물을 고민하는 분"
    ]
-  },
-  {
-   "type": "feature",
-   "h": "셋 중 하나는<br><span class=\"hl\">내 손에 맞아요</span>",
-   "size": 64,
-   "img": "inputs/ai/v3/trio2.png",
-   "style": "height:1170px;object-fit:cover",
-   "pale": true
   },
   {
    "type": "qa",
    "h": "자주 묻는 질문",
    "items": [
-    [
-     "아프진 않나요?",
-     "힘을 빼고 한 방향으로 가볍게 쓰세요. 따끔하거나 붉어지면 바로 멈추세요."
-    ],
-    [
-     "얼마나 자주 쓰나요?",
-     "한 번에 많이 하기보다 피부 상태를 보면서 나눠 쓰세요."
-    ],
-    [
-     "깨지지는 않나요?",
-     "유리라서 떨어뜨리면 깨질 수 있어요. 금이 갔다면 쓰지 마세요."
-    ],
-    [
-     "어떤 모양이 좋을까요?",
-     "손이 작으면 망고형, 길게 쥐는 쪽이 편하면 8자형을 보세요. 사이즈는 재는 위치에 따라 조금 다를 수 있어요."
-    ]
+    ["아프진 않나요?", "힘을 빼고 한 방향으로 가볍게 쓰세요. 따끔하거나 붉어지면 바로 멈추세요."],
+    ["얼마나 자주 쓰나요?", "한 번에 많이 하기보다 피부 상태를 보면서 나눠 쓰세요."],
+    ["깨지지는 않나요?", "유리라서 떨어뜨리면 깨질 수 있어요. 금이 갔다면 쓰지 마세요."],
+    ["보관함은 어떤 건가요?", "흰색 원통형 보관함이에요. 물기를 말린 뒤 넣어 주세요."]
    ]
   },
   {
    "type": "info",
    "rows": [
-    [
-     "제품명",
-     "유리 각질제거기"
-    ],
-    [
-     "크기",
-     "타원 5 × 10cm, 망고 5.5 × 9.5cm, 8자 5 × 12.5cm"
-    ],
-    [
-     "구성",
-     "제품 1개, 투명 케이스"
-    ],
-    [
-     "재질",
-     "강화유리 (공급처 표기, 8자형 연결부 재질 미상)"
-    ],
-    [
-     "제조국",
-     "중국"
-    ],
-    [
-     "사진 안내",
-     "사용 장면은 연출 이미지로, 모양과 색 등이 실제 제품과 다를 수 있어요."
-    ]
+    ["제품명", "유리 각질제거기 8자형"],
+    ["구성", "제품 1개, 보관함 1개"],
+    ["재질", "유리 (공급처 상품명 기준, 가운데 연결부 재질 미상)"],
+    ["사진 안내", "사용 장면은 연출 이미지로, 모양과 색 등이 실제 제품과 다를 수 있어요."]
    ]
   },
   {
    "type": "warn",
    "h": "주의사항",
    "items": [
-    [
-     "soft",
-     "힘을 빼고 가볍게"
-    ],
-    [
-     "no",
-     "상처·염증 부위에는 쓰지 않기"
-    ],
-    [
-     "stop",
-     "따갑거나 붉어지면 멈추기"
-    ],
-    [
-     "foot",
-     "발 각질 관리 용도로만"
-    ],
-    [
-     "drop",
-     "금이 간 제품은 쓰지 않기"
-    ],
-    [
-     "child",
-     "어린이 손이 닿지 않게"
-    ]
+    ["soft", "힘을 빼고 가볍게"],
+    ["no", "상처·염증 부위에는 쓰지 않기"],
+    ["stop", "따갑거나 붉어지면 멈추기"],
+    ["foot", "발 각질 관리 용도로만"],
+    ["drop", "금이 간 제품은 쓰지 않기"],
+    ["child", "어린이 손이 닿지 않게"]
    ]
   },
   {
    "type": "finale",
-   "img": "inputs/ai/v3/finale.png",
-   "h": "엄마 건 망고로,",
-   "big": "내 건 8자로",
-   "bigsize": 112
+   "img": "inputs/ai/v4/finale.png",
+   "h": "욕실 한쪽에,",
+   "big": "유리 8자 하나",
+   "bigsize": 104
   }
  ]
 }
